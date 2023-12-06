@@ -1,0 +1,3 @@
+- https://wicg.github.io/cookie-store/#typedefdef-cookielist
+- https://developer.mozilla.org/en-US/docs/Web/API/Document/cookie
+- https://developer.mozilla.org/en-US/docs/Web/API/CookieStore
